@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Hibernate",
+  "version": "0.1",
+  "description": "Hibernate tabs from the tab context menu or keyboard.",
+  "permissions": [
+    "tabs",
+    "contextMenus"
+  ],
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "commands": {
+    "hibernate-other-tabs": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+U",
+        "mac": "Command+Shift+U"
+      },
+      "description": "Hibernate other tabs"
+    }
+  }
+}
